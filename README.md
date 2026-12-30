@@ -2,11 +2,11 @@
 
 ###
 
-<p align="left">I'm a Mobile Developer in training, with a strong foundation in Front-end development.</p>
+<p align="left">.</p>
 
 ###
 
-<p align="left">💻 Currently working on personal projects and studying web and mobile development.</p>
+<p align="left">.</p>
 
 
 <hr>
@@ -35,9 +35,7 @@
 ##
 
 📌 **Current focus**<br>
-- JavaScript & TypeScript fundamentals<br>
-- mobile development<br>
-- Preparing for **mobile frameworks and native development**<br>
+
 
 ###
 <hr> 
